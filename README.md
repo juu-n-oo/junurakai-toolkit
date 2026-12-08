@@ -5,6 +5,7 @@ Reusable, local-first development harnesses for Dandi Works projects.
 ## Included
 
 - `skills/design-system-harness/`: Codex skill for design-system-led UI delivery.
+- `skills/tech-blog-voice/`: skill for writing Korean blog posts in Joonwoo's voice (평서형 `~다`체), with voice samples and a banned-expression list adapted from ten-toolkit `docs-check`.
 - `design-system/`: portable DTCG token baseline and decision documents.
 - `templates/static-web/`: Playwright visual-regression starting point for static sites.
 - `templates/react-shadcn/`: project-local shadcn configuration example.
